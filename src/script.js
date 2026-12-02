@@ -9,7 +9,7 @@ const driveLinks = [
     },
     {
         name: "2",
-        url: "https://drive.google.com/file/d/1B5TLNpuUcQQoTYtmjDMQF6zNmpsO20lE/view?usp=sharing",
+        url: "",
         type: "archivo",
         icon: "📁"
     },
