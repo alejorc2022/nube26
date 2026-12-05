@@ -39,7 +39,7 @@ const driveLinks = [
     },
     {
         name: "7",
-        url: "https://drive.google.com/file/d/1Ec73A6kPOOtruEcrLSsoZLtso0IFI8_4/view?usp=sharing",
+        url: "",
         type: "archivo",
         icon: "📁"
     },
