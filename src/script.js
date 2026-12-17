@@ -27,7 +27,7 @@ const driveLinks = [
     },
     {
         name: "5",
-        url: "https://www.transfernow.net/dl/20261211V0nKWUw4",
+        url: "",
         type: "archivo",
         icon: "📁"
     },
